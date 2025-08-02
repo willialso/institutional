@@ -1,0 +1,16 @@
+{
+  "percent_up": 35.67,
+  "percent_down": 53.0,
+  "percent_no_change": 11.33,
+  "percent_up_if_preceding_up": 78.5,
+  "percent_down_if_preceding_down": 82.4,
+  "percent_no_change_if_preceding_no_change": 44.1,
+  "percent_up_if_preceding_down_or_no_change": 21.5,
+  "percent_down_if_preceding_up_or_no_change": 16.98,
+  "percent_no_change_if_preceding_up_or_down": 55.88,
+  "average_length_up_run": 4.65,
+  "average_magnitude_up_run": 10.89,
+  "average_length_down_run": 5.68,
+  "average_magnitude_down_run": -16.33,
+  "average_length_no_change_run": 1.79
+}

@@ -1,0 +1,4 @@
+[
+  { "name": "coinbase", "endpoint": "https://api.coinbase.com/v2/prices/BTC-USD/spot" },
+  { "name": "kraken", "endpoint": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD" }
+]

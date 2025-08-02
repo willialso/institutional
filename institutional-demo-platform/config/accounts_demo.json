@@ -1,0 +1,4 @@
+[
+  {"account_id": "inst1", "positions": [{"symbol":"BTC-FUT","side":"long","qty":10,"entryPrice":60000}]},
+  {"account_id": "inst2", "positions": [{"symbol":"BTC-FUT","side":"short","qty":15,"entryPrice":59000}]}
+]

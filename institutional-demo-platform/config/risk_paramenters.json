@@ -1,0 +1,7 @@
+{
+  "max_delta": 100,
+  "max_gamma": 40,
+  "max_inventory": 40,
+  "premium_alpha": 0.45,
+  "premium_beta": 0.45
+}
